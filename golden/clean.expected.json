@@ -1,0 +1,76 @@
+[
+  {
+    "exit": 0,
+    "stdout": "Received 20 Demo Beans, Sep 30, 2026, shelf A-01.\nStock line id 1: 20 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 10 Demo Beans, Nov 30, 2027, shelf A-01.\nStock line id 2: 10 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Added 5 Demo Beans, Nov 30, 2027, shelf A-01.\nStock line id 2: 15 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 12 Demo Rice, Jul 15, 2026, shelf B-01.\nStock line id 3: 12 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 30 Demo Pasta, Dec 31, 2026, shelf B-02.\nStock line id 4: 30 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Demo Beans: 35 on hand\n  id 1    A-01   lot L-1    Sep 30, 2026   20\n  id 2    A-01   lot L42    Nov 30, 2027   15\nDemo Pasta: 30 on hand\n  id 4    B-02   lot S-1    Dec 31, 2026   30\nDemo Rice: 12 on hand\n  id 3    B-01   lot E-1    Jul 15, 2026   12\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Demo Rice: 12 on hand\n  id 3    B-01   lot E-1    Jul 15, 2026   12\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Pick list ORD-1 (walking order)\n  A-01  Demo Beans          lot L-1   expires Sep 30, 2026   take 20\n  A-01  Demo Beans          lot L42   expires Nov 30, 2027   take 5\n  B-01  Demo Rice           lot E-1   expires Jul 15, 2026   take 4\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Demo Beans: 10 on hand\n  id 2    A-01   lot L42    Nov 30, 2027   10\nDemo Pasta: 30 on hand\n  id 4    B-02   lot S-1    Dec 31, 2026   30\nDemo Rice: 8 on hand\n  id 3    B-01   lot E-1    Jul 15, 2026   8\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Expiring in the next 60 days: 1 lot\n  Jul 15, 2026  Demo Rice  lot E-1  shelf B-01  qty 8  (44 days left)\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Expiring in the next 30 days: 0 lots\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Expired: 0 lots\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Count saved for id 1: now 3 (+3).\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Wrote out/stock.csv\nWrote out/pick_lists.csv\n",
+    "stderr": "",
+    "files": {
+      "out/stock.csv": "item_name,gtin,lot_code,expiry_date,received_date,location,qty\nDemo Beans,00012345678905,L-1,2026-09-30,2026-06-01,A-01,3\nDemo Beans,00012345678905,L42,2027-11-30,2026-06-01,A-01,10\nDemo Pasta,00000096385074,S-1,2026-12-31,2026-06-01,B-02,30\nDemo Rice,04006381333931,E-1,2026-07-15,2026-06-01,B-01,8\n",
+      "out/pick_lists.csv": "order_id,item_name,lot_code,expiry_date,location,qty\nORD-1,Demo Beans,L-1,2026-09-30,A-01,20\nORD-1,Demo Beans,L42,2027-11-30,A-01,5\nORD-1,Demo Rice,E-1,2026-07-15,B-01,4\n"
+    }
+  }
+]

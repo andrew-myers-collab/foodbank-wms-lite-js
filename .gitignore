@@ -1,0 +1,7 @@
+node_modules/
+*.log
+fbwms.json
+*.json.tmp
+out/
+export/
+.DS_Store

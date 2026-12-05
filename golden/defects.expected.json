@@ -1,0 +1,137 @@
+[
+  {
+    "exit": 0,
+    "stdout": "Received 10 Demo Beans, Sep 30, 2026, shelf A-01.\nStock line id 1: 10 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The barcode number is not valid. Scan again or type the number.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The barcode number is not valid. Scan again or type the number.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The date in the barcode is not valid.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The barcode number is not valid. Scan again or type the number.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The quantity must be a whole number greater than 0.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The quantity must be a whole number greater than 0.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The expiry date is not valid. Type it as YYYY-MM-DD.\n"
+  },
+  {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "This food expired on May 01, 2026. It was not stored. Check with a lead.\n"
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 3 Demo Beans, May 01, 2026, shelf Q-1. This food is expired and is held apart. It will not be picked.\nStock line id 2: 3 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "This is a new item. Type a name for it (--name).\n"
+  },
+  {
+    "exit": 1,
+    "stdout": "Pick list O-1 (walking order)\n  A-01  Demo Beans          lot L-1   expires Sep 30, 2026   take 10\nOrder O-1 is short: Demo Beans, wanted 15, have 10.\nNothing was saved. Use --allow-short to save what is on the shelf.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Demo Beans: 13 on hand\n  id 2    Q-1    lot OLD    May 01, 2026   3\n  id 1    A-01   lot L-1    Sep 30, 2026   10\n",
+    "stderr": ""
+  },
+  {
+    "exit": 1,
+    "stdout": "Pick list O-1 (walking order)\n  A-01  Demo Beans          lot L-1   expires Sep 30, 2026   take 10\nOrder O-1 is short: Demo Beans, wanted 15, have 10.\nThe short quantity was saved.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Order O-1 already has a pick list.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "No item has the barcode 4006381333931. Receive it first.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The quantity must be a whole number greater than 0.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "Write each line as barcode=quantity, not '012345678905'.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "Type an order number.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "Minimum days must be a whole number, 0 or more.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "Type a reason for the count change.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "No stock line has the id 99.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The quantity must be a whole number 0 or more.\n"
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The quantity must be a whole number 0 or more.\n"
+  },
+  {
+    "exit": 0,
+    "stdout": "Expired: 1 lot\n  May 01, 2026  Demo Beans  lot OLD  shelf Q-1  qty 3  (expired 31 days ago)\n",
+    "stderr": ""
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "The date is not valid. Type it as YYYY-MM-DD.\n"
+  },
+  {
+    "exit": 0,
+    "stdout": "Expiring in the next 5 days: 0 lots\n",
+    "stderr": ""
+  }
+]

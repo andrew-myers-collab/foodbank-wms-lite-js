@@ -1,0 +1,7 @@
+[
+  {
+    "exit": 0,
+    "stdout": "Demo Pantry, today Jun 01, 2026\nReceived 30 lots. Stock: 12 items.\nScan 200000000081 refused: The barcode number is not valid. Scan again or type the number.\nPick list ORD-1 (walking order)\n  A-01  Demo Canned Beans   lot L-77  expires Jun 01, 2026   take 12\n  A-01  Demo Canned Beans   lot L-80  expires Sep 30, 2026   take 8\nPick list ORD-2 (walking order)\n  B-02  Demo Rice           lot R-20  expires Jan 31, 2027   take 10\n  B-02  Demo Rice           lot R-10  expires Jan 31, 2027   take 5\n  C-02  Demo Water          lot W-2   expires Jan 01, 2028   take 10\n  (Demo Rice: R-20 and R-10 expire the same day; R-20 came in first, so it goes first.)\nOrder ORD-3 is short: Demo Baby Formula, wanted 20, have 14.\nExpiring in 30 days: 5 lots. Expired: 1 lot.\n",
+    "stderr": ""
+  }
+]

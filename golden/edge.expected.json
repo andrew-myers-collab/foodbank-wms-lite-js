@@ -1,0 +1,116 @@
+[
+  {
+    "exit": 0,
+    "stdout": "Received 20 Demo Pasta, Nov 30, 2026, shelf B-01.\nStock line id 1: 20 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "This food expired on Feb 28, 2026. It was not stored. Check with a lead.\n"
+  },
+  {
+    "exit": 0,
+    "stdout": "Added 5 Demo Pasta, Nov 30, 2026, shelf B-01.\nStock line id 1: 25 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 10 Demo Rice, Jan 31, 2027, shelf B-02.\nStock line id 2: 10 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 25 Demo Rice, Jan 31, 2027, shelf B-02.\nStock line id 3: 25 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 4 Demo Water, no expiry date, shelf C-02.\nStock line id 4: 4 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 4 Demo Water, Jan 01, 2028, shelf C-02.\nStock line id 5: 4 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "This is a new item. Type a name for it (--name).\n"
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 12 Demo Milk, Jun 01, 2026, shelf C-01.\nStock line id 6: 12 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Received 12 Demo Milk, Jun 04, 2026, shelf C-01.\nStock line id 7: 12 on hand.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Demo Milk: 24 on hand\n  id 6    C-01   lot M-1    Jun 01, 2026   12\n  id 7    C-01   lot M-2    Jun 04, 2026   12\nDemo Pasta: 25 on hand\n  id 1    B-01   lot P-11   Nov 30, 2026   25\nDemo Rice: 35 on hand\n  id 2    B-02   lot R-20   Jan 31, 2027   10\n  id 3    B-02   lot R-10   Jan 31, 2027   25\nDemo Water: 8 on hand\n  id 5    C-02   lot W-9    Jan 01, 2028   4\n  id 4    C-02   lot -      no expiry date 4\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Pick list E-1 (walking order)\n  B-02  Demo Rice           lot R-20  expires Jan 31, 2027   take 10\n  B-02  Demo Rice           lot R-10  expires Jan 31, 2027   take 5\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Pick list E-2 (walking order)\n  C-01  Demo Milk           lot M-2   expires Jun 04, 2026   take 5\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Pick list E-3 (walking order)\n  C-01  Demo Milk           lot M-1   expires Jun 01, 2026   take 7\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Pick list E-4 (walking order)\n  C-02  Demo Water          lot W-9   expires Jan 01, 2028   take 3\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Expiring in the next 0 days: 1 lot\n  Jun 01, 2026  Demo Milk  lot M-1  shelf C-01  qty 5  (expires today)\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Expiring in the next 3 days: 2 lots\n  Jun 01, 2026  Demo Milk  lot M-1  shelf C-01  qty 5  (expires today)\n  Jun 04, 2026  Demo Milk  lot M-2  shelf C-01  qty 7  (3 days left)\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Expired: 1 lot\n  Jun 01, 2026  Demo Milk  lot M-1  shelf C-01  qty 5  (expired 1 day ago)\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Count saved for id 1: now 0 (-25).\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Count saved for id 2: now 9 (+9).\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "No stock found.\n",
+    "stderr": ""
+  },
+  {
+    "exit": 0,
+    "stdout": "Wrote out/stock.csv\nWrote out/pick_lists.csv\n",
+    "stderr": "",
+    "files": {
+      "out/stock.csv": "item_name,gtin,lot_code,expiry_date,received_date,location,qty\nDemo Milk,00200000000059,M-1,2026-06-01,2026-04-05,C-01,5\nDemo Milk,00200000000059,M-2,2026-06-04,2026-04-05,C-01,7\nDemo Rice,00200000000028,R-20,2027-01-31,2026-03-01,B-02,9\nDemo Rice,00200000000028,R-10,2027-01-31,2026-04-01,B-02,20\nDemo Water,00200000000042,W-9,2028-01-01,2026-04-03,C-02,1\nDemo Water,00200000000042,,,2026-04-02,C-02,4\n",
+      "out/pick_lists.csv": "order_id,item_name,lot_code,expiry_date,location,qty\nE-1,Demo Rice,R-20,2027-01-31,B-02,10\nE-1,Demo Rice,R-10,2027-01-31,B-02,5\nE-2,Demo Milk,M-2,2026-06-04,C-01,5\nE-3,Demo Milk,M-1,2026-06-01,C-01,7\nE-4,Demo Water,W-9,2028-01-01,C-02,3\n"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "demo",
+  "steps": [
+    {
+      "args": [
+        "demo"
+      ]
+    }
+  ]
+}
