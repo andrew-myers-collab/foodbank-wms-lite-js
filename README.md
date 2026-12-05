@@ -1,5 +1,7 @@
 # foodbank-wms-lite-js
 
+[![ci](https://github.com/andrew-myers-collab/foodbank-wms-lite-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/foodbank-wms-lite-js/actions/workflows/ci.yml)
+
 A small food bank often tracks stock on paper or in a spreadsheet. Food that expires first sits at the back of the shelf, and donations arrive with no lot or expiry record. This tool keeps stock by lot and expiry date in one local file. It takes donations by barcode scan, and it prints pick lists that use the first-expired-first-out rule. It runs on one computer, with no accounts and no internet.
 
 This is the JavaScript (Node 22, no dependencies) port of `foodbank-wms-lite`, which is written in Python. It has the same rules, rule IDs, messages, rounding, and exit codes, and it gives the same output on the same data. The golden files in `golden/` come from the original.
